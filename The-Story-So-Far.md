@@ -10,4 +10,19 @@
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP37-CHIKV-Protease-HTS-non-covalent/assets/108078845/03d913f0-7be9-44ee-a2b3-e1945a510e23)
 
+## QC and HitTriage:
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP37-CHIKV-Protease-HTS-non-covalent/assets/108078845/d85a0d80-cc82-4cf5-9eeb-95fc6ede0ba5)
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP37-CHIKV-Protease-HTS-non-covalent/assets/108078845/1a2ef647-6920-4d6d-9f9d-8ef4f7cfa4bd)
+
+## Filtering and prioritization:
+* initial hits further screened based on data reproducibility, solubility, off-target activity
+* Additional filtering process eliminated false positives and project advanced with two hits
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP37-CHIKV-Protease-HTS-non-covalent/assets/108078845/4e48b729-0c83-4a99-9597-3cdbb46d22fc)
+
+
+## **Updated**: April 30, 2024
+
 
